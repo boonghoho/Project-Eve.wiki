@@ -13,3 +13,5 @@
 - Willpower
   - 허기 소모율 감소
   - 체온 소모율 감소
+
+![image](https://github.com/user-attachments/assets/7cb9780d-959f-4a38-a6e8-16a59d9aa6a7)
